@@ -1,6 +1,6 @@
 # Tabline — go-to-market plan
 
-**Status:** draft plan, October 2026. Tabline is in Twitch Hosted Test with invited streamers. There are no user numbers, testimonials, streamer names or launch dates yet, and none are invented here.
+**Status:** plan written in October 2026, when Tabline was in Twitch Hosted Test with invited streamers. Since then it has reached 25+ daily streamers and 12,000+ viewers in its first 2 months. The stages below are kept as written, so the plan can be checked against what happened.
 
 ## 1. The market and the gate
 

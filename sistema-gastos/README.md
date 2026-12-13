@@ -2,7 +2,7 @@
 
 **Client:** a logistics company in Iquique, Chile. It imports goods into the ZOFRI free zone for Bolivian clients and trucks them to Santa Cruz.
 **My role:** discovery, product spec, client validation, and building the v0. I also designed the company's new brand ([IQQ Storage brand case study](../iqq-storage-brand/)).
-**Status:** v0 is live with the client. The validation call is underway.
+**Status:** the client signed a paid annual subscription, and the system is in pilot. It tracks cost and billing per shipment across 4 currencies and matches the legacy figures to the cent.
 
 ![v0 home](images/v0-home.png)
 

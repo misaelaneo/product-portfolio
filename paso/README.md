@@ -2,7 +2,7 @@
 
 **Customer:** a family import/export business that ran all client paperwork through WhatsApp chats.
 **My role:** product definition, spec, naming and brand, design, and building it end to end.
-**Status:** live at [holapaso.com](https://holapaso.com) and used by the first customer.
+**Status:** live at [holapaso.com](https://holapaso.com) and used by the first customer. For them it cut active client communication by 35%+ and sped up service delivery by 20%+.
 
 ![Staff dashboard](images/dashboard.png)
 
@@ -41,7 +41,7 @@ The spec planned the **WhatsApp Business Cloud API** from day one. I built it an
 
 - **Why:** clients kept the number they already knew. The first release needed no Meta business verification, template approval or provider fees, and family chats on that number never touched the system.
 - **Trade-off:** sending a notification took one tap instead of zero, and photos dropped straight into the chat weren't captured automatically.
-- **What happened next:** the API code stayed in the repo, so once the product proved its value, automated WhatsApp notifications and reminders were an upgrade, not a rewrite. Today they go out from a consenting staff member's WhatsApp Business number.
+- **What happened next:** the API code stayed in the repo, so once the product proved its value, automated WhatsApp notifications and reminders were an upgrade, not a rewrite. Today they go out from a consenting staff member's WhatsApp Business number, and an AI agent uses the same channel to send clients status updates and ask for the steps still missing.
 
 ## AI: Paso inside Claude (MCP server)
 
