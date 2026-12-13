@@ -2,7 +2,7 @@
 
 **What it is:** a Twitch video-overlay extension. Viewers hover the stream to see both teams, items, runes, objectives and player cards, updated about a second after the game changes. It has four parts: the viewer extension, a Windows companion app for the streamer, a backend on Cloudflare Workers, and a public website.
 **My role:** product owner and builder.
-**Status:** in Twitch Hosted Test with invited streamers. The Riot production API key is in review.
+**Status:** live on Twitch. It reached 25+ daily streamers and 12,000+ viewers in its first 2 months.
 
 ![Tabline showreel](images/showreel.gif)
 
